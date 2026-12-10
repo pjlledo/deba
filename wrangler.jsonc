@@ -1,0 +1,7 @@
+{
+  // Despliegue de la app como Worker de Cloudflare (sitio estático).
+  // El nombre debe coincidir con el del Worker «deba» en Cloudflare.
+  "name": "deba",
+  "compatibility_date": "2026-10-01",
+  "assets": { "directory": "./" }
+}
