@@ -3,5 +3,7 @@
   // El nombre debe coincidir con el del Worker «deba» en Cloudflare.
   "name": "deba",
   "compatibility_date": "2026-10-01",
+  // Versiones de prueba de cada rama o PR (npx wrangler preview); el bloque puede ir vacío.
+  "previews": {},
   "assets": { "directory": "./" }
 }
